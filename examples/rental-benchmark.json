@@ -1,0 +1,12 @@
+{
+  "search": "Shinjuku",
+  "checkIn": "2027-03-12",
+  "checkOut": "2027-03-14",
+  "adults": 4,
+  "propertyTypes": [
+    "apartment",
+    "serviced_apartment",
+    "entire_house"
+  ],
+  "maxItems": 50
+}

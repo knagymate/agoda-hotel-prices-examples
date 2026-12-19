@@ -1,0 +1,8 @@
+{
+  "search": "Paris",
+  "sortBy": "price_low_to_high",
+  "maxPrice": 100,
+  "minReviewScore": 7,
+  "currency": "EUR",
+  "maxItems": 50
+}
