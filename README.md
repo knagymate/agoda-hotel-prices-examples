@@ -142,4 +142,4 @@ Paste one of these inputs into the Actor's JSON input in Apify Console, or use i
 
 ## License
 
-The example code is available under the [MIT license](LICENSE). Sample data is included only to show the output format.
+The example code is available under the [MIT license](LICENSE). The license does not cover the sample data in `sample/` or the Apify Actor itself. Sample data is included only to show the output format.
