@@ -96,6 +96,16 @@ python to_csv.py <dataset ID> results.csv
 python to_csv.py <dataset ID> results.xlsx
 ```
 
+### Compare two dates
+
+A discount badge doesn't tell you if a night is cheap. The price of the same hotel on another night does:
+
+```bash
+python compare_dates.py Sydney 2027-01-14 2026-12-31
+```
+
+[compare_dates.py](examples/compare_dates.py) runs the Actor once per date, matches the hotels on `propertyId` and prints how much each price changes. Both dates must be in the future. Two runs of 50 hotels cost about $0.40 on the Free plan. Only hotels that are in both results can be compared, so expect fewer than 50 matches; raise `MAX_ITEMS` in the script for a more reliable result.
+
 ## What it costs
 
 You pay per result plus a small start fee. ~1,000 properties ≈ $4.00 on the Free plan.
@@ -119,6 +129,13 @@ Paste one of these inputs into the Actor's JSON input in Apify Console, or use i
 | Measure the upscale market | Only 4 and 5 star properties, for average rate and discount levels. | [upscale-market.json](examples/upscale-market.json) | [Run it](https://apify.com/knagymate/fast-agoda-scraper) |
 | Benchmark a short-term rental | Apartments and homes for four guests and a weekend stay. | [rental-benchmark.json](examples/rental-benchmark.json) | [Run it](https://apify.com/knagymate/fast-agoda-scraper) |
 | List the best rated places | Only properties with a guest score of 9 or higher. | [best-rated.json](examples/best-rated.json) | [Run it](https://apify.com/knagymate/fast-agoda-scraper) |
+
+## Example analysis: New Year's Eve prices
+
+I compared the December 31 price of 2,720 hotels in ten cities with their own mid-January price. The typical 4 or 5 star hotel in Sydney went from $141 to $548.
+
+- **Article:** [The same Sydney hotels: $141 in January, $548 on New Year's Eve](https://dev.to/knagymate/the-same-sydney-hotels-141-in-january-548-on-new-years-eve-1400)
+- **Dataset:** free on [Kaggle](https://www.kaggle.com/datasets/mtkovcsnagy/new-years-eve-hotel-prices-in-10-cities-agoda) and [Hugging Face](https://huggingface.co/datasets/knagymate/new-years-eve-hotel-prices), without hotel names
 
 ## FAQ
 
